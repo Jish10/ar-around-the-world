@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 8918f73a1da464aea97f5a735220917f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - weatherTextObject: {fileID: 1360557832432697866, guid: a581a66efc85e4149833e4e337dfd209, type: 3}
+  - timeTextObject: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
